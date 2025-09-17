@@ -1,0 +1,10 @@
+<header class="container mx-auto pt-5 mb-10">
+    <div class="rounded-lg shadow border border-gray-100 px-10 py-4 flex justify-between items-center">
+        <a href="/" class="text-xl font-bold">ВСети</a>
+        {{#if authorized}}
+            <p>Привет, {{username}}</p>
+        {{else}}
+            <a href="/login" class="inline-flex items-center gap-2 hover:opacity-70 duration-100"><img src="images/login-icon.png" width="20" alt="Кнопка входа"> Войти</a>
+        {{/if}}
+    </div>
+</header>
